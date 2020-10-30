@@ -22,3 +22,5 @@ v3 > v4
 v3.1.0
 * `Screen.dpr` moved to `Configuration.dpr`
 
+v3.0
+* Zingtouch lib has ben removed
