@@ -1,4 +1,4 @@
-v4.1.2 > v4.1.3
+v4.1.2 > v4.2
 
 * `Configuration.is_mobile` Moved to OS class
 * `Configuration.is_ios` Moved to OS class
@@ -18,7 +18,6 @@ v4.1.2 > v4.1.3
 v3 > v4
 
 * Removed three from index. Now loaded as module
-
 
 v3.1.0
 * `Screen.dpr` moved to `Configuration.dpr`
