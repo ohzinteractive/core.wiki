@@ -1,11 +1,8 @@
 v4.1.2 > v4.1.3
 
-* Configuration.
-    `is_mobile`
-    `is_ios`
-    `is_ipad`
-
-  Moved to OS class
+* `Configuration.is_mobile` Moved to OS class
+* `Configuration.is_ios` Moved to OS class
+* `Configuration.is_ipad` Moved to OS class 
 
 
 * `Graphics.init(canvas, msaa, context_attributes)`
