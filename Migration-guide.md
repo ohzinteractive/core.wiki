@@ -1,1 +1,28 @@
-Welcome to the core wiki!
+v4.1.2 > v4.1.3
+
+* Configuration.
+    `is_mobile`
+    `is_ios`
+    `is_ipad`
+
+  Moved to OS class
+
+
+* `Graphics.init(canvas, msaa, context_attributes)`
+  
+  changed to 
+
+  `Graphics.init(canvas, context_attributes)`
+
+
+* `Graphics.on_resize` called internally
+
+
+v3 > v4
+
+* Removed three from index. Now loaded as module
+
+
+v3.1.0
+* `Screen.dpr` moved to `Configuration.dpr`
+
