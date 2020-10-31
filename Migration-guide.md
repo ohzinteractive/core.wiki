@@ -4,19 +4,10 @@ v4.1.2 > v4.2
 * `Configuration.is_ios` Moved to OS class
 * `Configuration.is_ipad` Moved to OS class 
 
-* `ArrayUtilities` moved to `Utilities.ArrayUtilities`
-* `CameraUtilities` moved to `Utilities.CameraUtilities`
-* `EasingFunctions` moved to `Utilities.EasingFunctions`
-* `FrustumPointFitter` moved to `Utilities.FrustumPointFitter`
-* `GeometryUtilities` moved to `Utilities.GeometryUtilities`
-* `ImageUtilities` moved to `Utilities.ImageUtilities`
-* `MathUtilities` moved to `Utilities.MathUtilities`
-* `ModelUtilities` moved to `Utilities.ModelUtilities`
-* `ObjectUtilities` moved to `Utilities.ObjectUtilities`
-* `TimeUtilities` moved to `Utilities.TimeUtilities`
-* `Validation` moved to `Utilities.Validation`
-* `MeshSampler` moved to `Utilities.MeshSampler`
-
+* Moved `Components.Grid` to `Grid`
+* Moved `Components.UIElement` to `UIElement`
+* Moved `Components.Text2D` to `Text2D`
+* Moved `Components.Line` to `Line`
 
 * `Graphics.init(canvas, msaa, context_attributes)`
   
