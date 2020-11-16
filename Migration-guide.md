@@ -1,6 +1,10 @@
 Any Version:
 * Match Three's version with the one set on the core's `package.json` 
 
+v4.6.2 > v4.8
+
+* `CSSAnimator.finished_callback` Sends the animator itselt instead of the html element.
+
 v4.1.2 > v4.2
 
 * `Configuration.is_mobile` Moved to OS class
