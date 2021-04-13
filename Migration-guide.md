@@ -1,5 +1,26 @@
-Any Version:
-* Match Three's version with the one set on the core's `package.json` 
+v4.18 > v5.0
+
+* Added `init()` method to `AppApi.js`. `init()` is called at the very beginning of the execution. Even before start loading assets. Consider this function as the old `constructor()`. We added this to support `dispose` and `load` the entire app many times in a single run.
+
+* Added `Initializer`. Now you should remove on `AppApi.init()`:
+    - `Graphic.init()`
+    - `Input.init()`
+    - `Debug.init()`
+
+  Then add:
+    - `Initializer.init(canvas, app_container, context_attributes)`
+
+* Rename `CameraDebugState` to `CameraStandardState`.
+
+* And other small changes. Please use [this commit](https://github.com/ohzinteractive/ohzi-boilerplate/commit/b3737d588ca5adbd24f1c0d150281dbe9ee21307) as reference.
+
+v4.9 > v4.18
+
+* `BaseApplication` post_start method changed to `on_post_start`
+
+v4.6.2 > v4.9
+
+* Update `THREEJS` to v123
 
 v4.6.2 > v4.8
 
