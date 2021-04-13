@@ -1,3 +1,24 @@
+v5.3 > v5.4
+
+All Views must have a draw.io XML (it could be empty) in order to make it work. 
+You should use `npm run create_view` command now to create new views.
+
+`update` method is split in two parts. Now there are 2 methods:
+  - `update_transition`: is called when a `ViewManager.go_to_view(view_name)` is called. it will be updated during the transition defined in the draw.io file from that view.
+  - `update`: is the regular update method. The only difference is now it is called right after the transition is finished.
+
+v5.1 > v5.2
+
+`ViewComponent` constructor receives the name of the component.
+
+v5.0 > v5.1
+
+Added View transition system.
+  - `MainApplication.start()` now is `MainApplication.on_enter()`
+  - `MainApplication.end()` now is `MainApplication.on_exit()` 
+  - All Views should extend from `ApplicationView` (from this core)
+  - All Components should extend from `ViewComponent` (from this core)
+
 v4.18 > v5.0
 
 * Added `init()` method to `AppApi.js`. `init()` is called at the very beginning of the execution. Even before start loading assets. Consider this function as the old `constructor()`. We added this to support `dispose` and `load` the entire app many times in a single run.
@@ -20,11 +41,11 @@ v4.9 > v4.18
 
 v4.6.2 > v4.9
 
-* Update `THREEJS` to v123
+* Update `THREEJS` to v123.
 
 v4.6.2 > v4.8
 
-* `CSSAnimator.finished_callback` Sends the animator itselt instead of the html element.
+* `CSSAnimator.finished_callback` Sends the animator itself instead of the HTML element.
 
 v4.1.2 > v4.2
 
@@ -49,7 +70,7 @@ v4.1.2 > v4.2
 
 v3 > v4
 
-* Removed three from index. Now loaded as module
+* Removed three from index. Now loaded as a module
 
 v3.1.0
 * `Screen.dpr` moved to `Configuration.dpr`
