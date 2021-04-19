@@ -1,3 +1,6 @@
+v5.4 > v5.5
+All Views must have an url.
+
 v5.3 > v5.4
 
 All Views must have a draw.io XML (it could be empty) in order to make it work. 
