@@ -1,3 +1,6 @@
+v5.5 > v5.6
+BasisLoader now receives a `renderer` and a `loader`
+
 v5.4 > v5.5
 All Views must have an url.
 
