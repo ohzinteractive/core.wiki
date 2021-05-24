@@ -1,3 +1,9 @@
+v5.7 > v5.8
+Add `before_enter` and `before_exit` methods to ApplicationView.
+
+v5.6 > v5.7
+Update Threejs from 123 to 128. At this point, the boilerplate shouldn't have three as a dependency.
+
 v5.5 > v5.6
 BasisLoader now receives a `renderer` and a `loader`
 
