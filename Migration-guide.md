@@ -1,3 +1,9 @@
+v5.8 > v5.9
+- Add the ability to skip a view transition.
+- Add and remove `before_enter` and `before_exit` classes when a view transition is performed.
+- Add `left_mouse_button_clicked` on Input.
+- Exposed `action_sequencer` to `update_transition` method.
+
 v5.7 > v5.8
 Add `before_enter` and `before_exit` methods to ApplicationView.
 
