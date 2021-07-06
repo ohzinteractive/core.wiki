@@ -1,5 +1,6 @@
 v5.9 > v5.10
 Replace `update_transition` method with `update_enter_transition` and `update_exit_transition` methods.
+
 v5.8 > v5.9
 - Add the ability to skip a view transition.
 - Add and remove `before_enter` and `before_exit` classes when a view transition is performed.
