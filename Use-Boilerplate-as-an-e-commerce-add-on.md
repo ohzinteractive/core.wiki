@@ -9,7 +9,6 @@ I will describe both methods and advantages and disadvantages of each one:
 ## Using an HTML iFrame element
 This is the easiest and more secure way in terms of making sure that the boilerplate will run in the same conditions as its standalone version.
 
-Here are some advantages and disadvantages:
 ### Advantages:
 - Easy to integrate (you will see how to do it below).
 - The boilerplate runs in an insolated scenario. That means that any modification on the main e-commerce code won't affect the boilerplate.
@@ -29,7 +28,6 @@ Here are some advantages and disadvantages:
 ## Putting the built code on the e-commerce by hand
 This method requires more steps, but it has interesting advantages like better integration with the main site and easier communication with the boilerplate API.
 
-Here are some advantages and disadvantages:
 ### Advantages:
 - You define a couple of `div` elements on the page you want the boilerplate, and you treat them like any other element in your site.
 - You have control over the HMTL and CSS that the boilerplate will use.
