@@ -40,7 +40,7 @@ This method requires more steps, but it has interesting advantages like better i
 ### How to use this method
 1. Build the boilerplate using `yarn build` command.
 2. Grab the javascript content in `dist` folder and put it on the e-commerce as an asset.
-3. Open the built HTML and extract the necessary code that the boilerplate need to run
+3. Open the built HTML and extract the necessary code that the boilerplate needs to run.
 4. Put this code into the page you want to show the boilerplate.
 5. Do steps 3 and 4 for the CSS code.
 6. Load the boilerplate javascript code on the desired page.
