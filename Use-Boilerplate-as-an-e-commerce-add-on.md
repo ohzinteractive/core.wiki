@@ -1,4 +1,4 @@
-In this document, you will see how to use [ohzi-boilerplate](https://github.com/ohzinteractive/ohzi-boilerplate) as an add-on for an e-commerce, but it should be similar to any other e-commerce.
+In this document, you will see how to use [ohzi-boilerplate](https://github.com/ohzinteractive/ohzi-boilerplate) as an add-on for an e-commerce, but it should be similar to any other site.
 
 There are 2 ways to use the boilerplate as an add-on:
 - Using an HTML iFrame element.
