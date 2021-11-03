@@ -1,3 +1,33 @@
+v5.15 > v5.16
+- Added `VideoLoader`.
+- Stop using Three texture Loader.
+- Added `Browser` Class. Remove `is_safari` from `OS` Class. It is available on `Browser` Class now.
+
+v5.14 > v5.15
+- Allow jump to another View in the middle of a transaction.
+- Use independent temp vectors on CameraUtilities.
+
+v5.13 > v5.14
+- Added `ActionSequencerBuilder.from_draw_io`.
+- Added `ActionSequencer.set_progress`.
+- Added Typescript types.
+
+v5.12 > v5.13
+- Reworked rendering workflow. Added scene render callbacks.
+- Exposed `StringUtilities`.
+- Use only one instance if a resource is loaded many times (checking by URL).
+
+v5.11 > v5.12
+- Integrated action events from draw io.
+- Added ViewContext for action events.
+- New constructor interface in `ViewComponent`: `constructor({ name, container })`
+- Added `enable_component` and `disable_component`.
+- Updated only enabled components.
+- **Deprecated** `get_component_by_name` method. Now should we use `ViewComponentManager.get` method.
+
+v5.10 > v5.11
+- Exposed `DualFilteringBlurrer`.
+
 v5.9 > v5.10
 Replace `update_transition` method with `update_enter_transition` and `update_exit_transition` methods.
 
