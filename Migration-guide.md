@@ -7,6 +7,8 @@ v5.14 > v5.15
 - Allow jump to another View in the middle of a transaction.
 - Use independent temp vectors on CameraUtilities.
 - `InitialView` has to be a valid container. We can use `container: { style: {} }`.
+- `set_opacity` calls have to be removed from `update_enter_transition` and `update_exit_transition`.
+- `pointer-events: none;` has to be removed from `div.before_enter`.
 
 v5.13 > v5.14
 - Added `ActionSequencerBuilder.from_draw_io`.
