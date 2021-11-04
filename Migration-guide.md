@@ -1,3 +1,6 @@
+v5.16 > v5.17
+- Update Three from `128` to `134`
+
 v5.15 > v5.16
 - Added `VideoLoader`.
 - Stop using Three texture Loader.
