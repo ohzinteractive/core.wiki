@@ -1,9 +1,9 @@
 v5.17 > v5.18
-- Renamed MathUtilities for OMath
-- Added lerp and clamp to OMath
+- Renamed `MathUtilities` for `OMath`
+- Added `lerp` and `clamp` to `OMath`
 
 v5.16 > v5.17
-- Update Three from `128` to `134`
+- Update Three from `128` to `134`.
 
 v5.15 > v5.16
 - Added `VideoLoader`.
