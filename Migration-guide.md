@@ -1,3 +1,7 @@
+v5.17 > v5.18
+- Renamed MathUtilities for OMath
+- Added lerp and clamp to OMath
+
 v5.16 > v5.17
 - Update Three from `128` to `134`
 
