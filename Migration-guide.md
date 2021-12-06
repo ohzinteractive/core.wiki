@@ -1,3 +1,9 @@
+v5.19 > v5.20
+- Added `ActionSequencer` playback speed.
+
+v5.18 > v5.19
+- Added `on_frame_end` application call.
+
 v5.17 > v5.18
 - Renamed `MathUtilities` for `OMath`
 - Added `lerp` and `clamp` to `OMath`
