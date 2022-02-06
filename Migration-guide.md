@@ -1,3 +1,13 @@
+v6.1 > v6.2
+- Update Three from 134 to 137.
+- Update PIT: Added `Input.clicked`. Added `is_touchscreen` flag. 
+
+v6.0 > v6.1
+- Added `Screen.size_changed` flag.
+
+v5.20 > v6.0
+- Change usage of ResourceBatch. All specific method were removed (like `add_texture` or `add_gltf`). Now all loaders should be added using `add_gltf` method. 
+
 v5.19 > v5.20
 - Added `ActionSequencer` playback speed.
 
@@ -143,4 +153,4 @@ v3.1.0
 * `Screen.dpr` moved to `Configuration.dpr`
 
 v3.0
-* Zingtouch lib has ben removed
+* Zingtouch lib has been removed
