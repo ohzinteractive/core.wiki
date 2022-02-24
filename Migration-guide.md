@@ -1,3 +1,8 @@
+v6.2 > v6.3
+- Add `view_change_subscribers` Observer to ViewManager.
+- Set components opacities from the core.
+- Add the ability to have more than one transition data for a view.
+
 v6.1 > v6.2
 - Update Three from 134 to 137.
 - Update PIT: Added `Input.clicked`. Added `is_touchscreen` flag. 
