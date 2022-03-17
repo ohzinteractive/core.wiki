@@ -10,6 +10,7 @@
 - `alt/option shift ↑`: Clone the focused line and put it **above** the original line.
 - `alt/option shift ↓`: Clone the focused line and put it **below** the original line.
 - `ctrl/cmd D`: Select selected word multiple times.
+- `ctrl/cmd shift L`: Select all occurrences of current selection.
 - `ctrl/cmd N`: Create new file.
 - `ctrl/cmd alt/option T`: Close all tabs except the selected one.
 - `ctrl/cmd W`: Close selected tab.
