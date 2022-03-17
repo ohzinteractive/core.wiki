@@ -1,6 +1,7 @@
 ## Keyboard shortcuts
 - `ctrl/cmd O`: Open new project for the first time.
 - `ctrl R`: Open new project quickly (not working the first time).
+- `ctrl/cmd shift N`: Open new window.
 - `ctrl/cmd P`: Open file.
 - `ctrl/cmd F`: Search in the opened file.
 - `ctrl/cmd shift F`: Search in the whole project.
