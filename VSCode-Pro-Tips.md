@@ -7,8 +7,10 @@
 - `ctrl/cmd shift F`: Search in the whole project.
 - `alt/option ↑`: Move the focused line one line **above**.
 - `alt/option ↓`: Move the focused line one line **below**.
-- `alt/option shift ↑`: Clone the focused line and put it **above** the original line.
-- `alt/option shift ↓`: Clone the focused line and put it **below** the original line.
+- `alt/option shift ↑`: Insert cursor above.
+- `alt/option shift ↓`: Insert cursor below.
+- `alt/option cmd ↑`: Move the focused line one line **above**.
+- `alt/option cmd ↓`: Move the focused line one line **below**.
 - `ctrl/cmd D`: Select selected word multiple times.
 - `ctrl/cmd shift L`: Select all occurrences of current selection.
 - `ctrl/cmd N`: Create new file.
