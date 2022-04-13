@@ -1,7 +1,21 @@
+v6.5 > v6.6
+- Rename `Screen` to `OScreen`. 
+- Add `OScreen.portrait`.
+
+v6.4 > v6.5
+- Added `KeyboardInput` into Input as .keyboard property.
+- Add buffer to Time.delta_time.
+
+v6.3 > v6.4
+- Move basis loader configuration outside loader
+
 v6.2 > v6.3
 - Add `view_change_subscribers` Observer to ViewManager.
+- Add `is_channel_redefined` to ActionSequencer.
 - Set components opacities from the core.
 - Add the ability to have more than one transition data for a view.
+- Fix manual clear buffer.
+- Fix jumps on ActionSequencer transitions.
 
 v6.1 > v6.2
 - Update Three from 134 to 137.
