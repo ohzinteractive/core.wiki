@@ -1,3 +1,28 @@
+## Nombrado
+- Escribir el nombre de los assets (texturas, modelos, etc) siempre en minuscula y la separacion de lapabras siempre con guion bajo.
+- **Carácteres prohibidos**: espacios, mayusculas, guiones medios, numeros al inicio del nombre, tildes.
+
+Ejemplo 1:
+❌ `03_short_back_and_sides_Bake.png`
+✅ `avatar_03_short_back_and_sides.png`
+✅ `avatar_03.png`
+
+Notas:
+- Comenzar el nombre del archivo con numero no es compatible en algunos navegadores.
+- El 03 por si solo no es muy representativo.
+- La palabra Bake es redundante. Ahora si tuvieramos varias texturas con el mismo nombre, donde una es el color, otra el normal, roughness, etc. Ahi si se podria especificar.
+- Si avatar_03 tiene una sola textura, es valido escribir lo minimo posible.
+
+Ejemplo 2: 
+❌ `text_hair04_mediumlengthfade.png`
+✅ `hair_04_medium_length_fade.png`
+✅ `hair_04.png`
+
+Notas: 
+- La palabra text es redundante.
+- Es preferible tener todas las palabras separadas con _ que algunas si y otras no. Queda mas facil de leer.
+- Si hair_04 tiene una sola textura, es valido escribir lo minimo posible.
+
 ## Generales
 - Un `gltf + bin` no se puede decodificar con `DRACO`.
 
