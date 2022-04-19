@@ -3,9 +3,9 @@
 - **Carácteres prohibidos**: espacios, mayusculas, guiones medios, numeros al inicio del nombre, tildes.
 
 Ejemplo 1:
-❌ `03_short_back_and_sides_Bake.png`
-✅ `avatar_03_short_back_and_sides.png`
-✅ `avatar_03.png`
+- ❌ `03_short_back_and_sides_Bake.png`
+- ✅ `avatar_03_short_back_and_sides.png`
+- ✅ `avatar_03.png`
 
 Notas:
 - Comenzar el nombre del archivo con numero no es compatible en algunos navegadores.
@@ -14,9 +14,9 @@ Notas:
 - Si avatar_03 tiene una sola textura, es valido escribir lo minimo posible.
 
 Ejemplo 2: 
-❌ `text_hair04_mediumlengthfade.png`
-✅ `hair_04_medium_length_fade.png`
-✅ `hair_04.png`
+- ❌ `text_hair04_mediumlengthfade.png`
+- ✅ `hair_04_medium_length_fade.png`
+- ✅ `hair_04.png`
 
 Notas: 
 - La palabra text es redundante.
