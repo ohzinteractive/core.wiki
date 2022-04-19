@@ -8,9 +8,9 @@ Ejemplo 1:
 - ✅ `avatar_03.png`
 
 Notas:
-- Comenzar el nombre del archivo con numero no es compatible en algunos navegadores.
+- Comenzar el nombre del archivo con número no es compatible en algunos navegadores.
 - El 03 por si solo no es muy representativo.
-- La palabra Bake es redundante. Ahora si tuvieramos varias texturas con el mismo nombre, donde una es el color, otra el normal, roughness, etc. Ahi si se podria especificar.
+- La palabra Bake es redundante. Ahora si tuvieramos varias texturas con el mismo nombre, donde una es el color, otra el normal, roughness, etc. Ahi si se podria especificar. (pero en minúcula).
 - Si avatar_03 tiene una sola textura, es valido escribir lo minimo posible.
 
 Ejemplo 2: 
@@ -20,7 +20,7 @@ Ejemplo 2:
 
 Notas: 
 - La palabra text es redundante.
-- Es preferible tener todas las palabras separadas con _ que algunas si y otras no. Queda mas facil de leer.
+- Es preferible tener todas las palabras separadas con `_` que algunas si y otras no. Queda mas facil de leer.
 - Si hair_04 tiene una sola textura, es valido escribir lo minimo posible.
 
 Ejemplo 3:
