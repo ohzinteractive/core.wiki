@@ -1,6 +1,6 @@
 ## Nombrado
-- Escribir el nombre de los assets (texturas, modelos, etc) siempre en minuscula y la separacion de lapabras siempre con guion bajo.
-- **Carácteres prohibidos**: espacios, mayusculas, guiones medios, numeros al inicio del nombre, tildes.
+- Escribir el nombre de los assets (texturas, modelos, etc) siempre en minúscula y la separación de las palabras siempre con guión bajo.
+- **Carácteres prohibidos**: espacios, mayusculas, guiones medios (-), numeros al inicio del nombre, tildes.
 
 Ejemplo 1:
 - ❌ `03_short_back_and_sides_Bake.png`
@@ -22,6 +22,16 @@ Notas:
 - La palabra text es redundante.
 - Es preferible tener todas las palabras separadas con _ que algunas si y otras no. Queda mas facil de leer.
 - Si hair_04 tiene una sola textura, es valido escribir lo minimo posible.
+
+Ejemplo 3:
+- ❌ `hair-3 Back_side.png`
+- ✅ `hair_3_back_side.png`
+- ✅ `hair_3.png`
+- ✅ `hair_03.png`
+
+Notas: 
+- Se está utilizando guion medio, espacio y mayúscula.
+- Si hair_3 tiene una sola textura, es valido escribir lo minimo posible.
 
 ## Generales
 - Un `gltf + bin` no se puede decodificar con `DRACO`.
