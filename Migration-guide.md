@@ -1,3 +1,6 @@
+v6.6 > v6.7
+- Add ability to change browser title.
+
 v6.5 > v6.6
 - Rename `Screen` to `OScreen`. 
 - Add `OScreen.portrait`.
