@@ -1,9 +1,18 @@
+v6.9 > v6.10
+- Support XR.
+
+v6.8 > v6.9
+- Added `AsyncTextureLoader`.
+
+v6.7 > v6.8
+- Use OHZI transitions editor for transitions.
+
 v6.6 > v6.7
-- Add ability to change browser title.
+- Added the ability to change browser title.
 
 v6.5 > v6.6
 - Rename `Screen` to `OScreen`. 
-- Add `OScreen.portrait`.
+- Added `OScreen.portrait`.
 
 v6.4 > v6.5
 - Added `KeyboardInput` into Input as .keyboard property.
