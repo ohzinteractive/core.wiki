@@ -1,5 +1,5 @@
 v6.10 > v6.11
-Added `load_html_images` and `load_html_videos` methods to ApplicationView.
+- Added `load_html_images` and `load_html_videos` methods to ApplicationView.
 
 v6.9 > v6.10
 - Support XR.
