@@ -1,3 +1,7 @@
+## VSCode vs Sublime Text
+- A better way to search things across a project.
+- A better way to navigate through searched stuff.
+
 ## Keyboard shortcuts
 - `ctrl/cmd O`: Open new project for the first time.
 - `ctrl R`: Open new project quickly (not working the first time).
