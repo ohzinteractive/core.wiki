@@ -1,3 +1,9 @@
+v6.12 > v6.13
+- Added `HTMLUtilities`.
+
+v6.11 > v6.12
+- Bring Input.clicked behavior to core.
+
 v6.10 > v6.11
 - Added `load_html_images` and `load_html_videos` methods to ApplicationView.
 
