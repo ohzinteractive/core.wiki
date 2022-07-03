@@ -1,5 +1,10 @@
+v6.13 > v6.14
+- Prevent to load a resource more than once.
+- Fixed take screenshot dpr restoration.
+
 v6.12 > v6.13
 - Added `HTMLUtilities`.
+- Removed sRGBEncoding from BasisLoader.
 
 v6.11 > v6.12
 - Bring Input.clicked behavior to core.
