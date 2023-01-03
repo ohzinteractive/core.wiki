@@ -1,12 +1,12 @@
 v7.1 > v8.0
-- Update three to r148.
+- Update Three to 148.
 
 v7.0 > v7.1
 - Refactored `GPUParticleSystem`.
 - Improved FP Texture detection.
 
 v6.16 > v7.0
-- Updated three to 146.
+- Updated Three to 146.
 - Removed `TMath` references in favor of `OMath`.
 - Fix transitions taking at least 1 second.
 
