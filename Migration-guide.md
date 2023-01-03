@@ -1,3 +1,26 @@
+v7.1 > v8.0
+- Update three to r148.
+
+v7.0 > v7.1
+- Refactored GPUParticleSystem.
+- Improved FP Texture detection.
+
+v6.16 > v7.0
+- Updated three to 146.
+- Removed `TMath` references in favor of `OMath`.
+- Fix transitions taking at least 1 second.
+
+v6.15 > v6.16
+- Added new attributes to `MeshSampler`.
+- Fixed camera copy methods.
+
+v6.14 > v6.15
+- GLTFDRACOLoader now receives DRACO loader from outside.
+- Improve AudioLoader.
+- Added `go_to_scene` to `ViewManager`.
+- Update PIT.
+- Allowed RGBETextureLoader to load HDR textures.
+
 v6.13 > v6.14
 - Prevent to load a resource more than once.
 - Fixed take screenshot dpr restoration.
