@@ -19,7 +19,7 @@ v6.14 > v6.15
 - Improve `AudioLoader`.
 - Added `go_to_scene` to `ViewManager`.
 - Update PIT.
-- Allowed RGBETextureLoader to load HDR textures.
+- Allowed `RGBETextureLoader` to load HDR textures.
 
 v6.13 > v6.14
 - Prevent to load a resource more than once.
