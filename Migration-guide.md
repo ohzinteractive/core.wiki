@@ -1,3 +1,9 @@
+v8.1 > v9.0
+Replace all 'export default' exports.
+
+v8.0 > v8.1
+- Add VR Support on three 148.
+
 v7.1 > v8.0
 - Update Three to 148.
 
