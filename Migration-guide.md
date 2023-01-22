@@ -1,5 +1,5 @@
 v8.1 > v9.0
-Replace all 'export default' exports.
+- Replace all 'export default' exports.
 
 v8.0 > v8.1
 - Add VR Support on three 148.
