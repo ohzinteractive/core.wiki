@@ -1,3 +1,6 @@
+v9.1 > v9.2
+- Add `get_random_color` to `StringUtilities`.
+
 v9.0 > v9.1
 - Rename `initial_state_data` to `default_state_data`.
 
