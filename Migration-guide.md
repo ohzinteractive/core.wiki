@@ -1,3 +1,6 @@
+v9.0 > v9.1
+- Rename `initial_state_data` to `default_state_data`.
+
 v8.1 > v9.0
 - Replace all 'export default' exports.
 
