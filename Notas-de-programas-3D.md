@@ -35,6 +35,7 @@ Notas:
 
 ## Generales
 - Un `gltf + bin` no se puede decodificar con `DRACO`.
+- `Animation Layer` no soporta nombres mayores a 13 carácteres.
 
 ## Blender
 - Blender usa el sistema de coordenadas "right hand". Esto significa que el eje Z apunta para arriba. Esto es un problema, porque en WebGL, el eje Y apunta para arriba. (Falta definir que se debe hacer para tener esto en cuenta).
