@@ -1,3 +1,6 @@
+v9.2 > v9.3
+- Exposed `AddMaterial` and `UnrealBloomComposeMaterial`
+
 v9.1 > v9.2
 - Add `get_random_color` to `StringUtilities`.
 
