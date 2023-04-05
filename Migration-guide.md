@@ -1,3 +1,7 @@
+v9.3 > v9.4
+- Use `ImageBitmap` when loading textures.
+- Add Extension to `CubemapLoader`.
+
 v9.2 > v9.3
 - Exposed `AddMaterial` and `UnrealBloomComposeMaterial`.
 
