@@ -1,6 +1,11 @@
+v9.4 > v9.5
+- Bring boilerplate tasks into core.
+- Update PIT to 2.0.0
+
 v9.3 > v9.4
 - Use `ImageBitmap` when loading textures.
 - Add Extension to `CubemapLoader`.
+- Expose `ActionSequencer.playback_speed` as URL param.
 
 v9.2 > v9.3
 - Exposed `AddMaterial` and `UnrealBloomComposeMaterial`.
