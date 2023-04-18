@@ -51,7 +51,7 @@ v6.14 > v6.15
 - Allowed `RGBETextureLoader` to load HDR textures.
 
 v6.13 > v6.14
-- Prevent to load a resource more than once.
+- Prevent loading a resource more than once.
 - Fixed take screenshot dpr restoration.
 
 v6.12 > v6.13
@@ -59,7 +59,7 @@ v6.12 > v6.13
 - Removed sRGBEncoding from BasisLoader.
 
 v6.11 > v6.12
-- Bring Input.clicked behavior to core.
+- Bring `Input.clicked` behavior to core.
 
 v6.10 > v6.11
 - Added `load_html_images` and `load_html_videos` methods to ApplicationView.
@@ -85,7 +85,7 @@ v6.4 > v6.5
 - Add buffer to Time.delta_time.
 
 v6.3 > v6.4
-- Move basis loader configuration outside loader
+- Move basis loader configuration outside Loader.
 
 v6.2 > v6.3
 - Add `view_change_subscribers` Observer to ViewManager.
@@ -103,7 +103,7 @@ v6.0 > v6.1
 - Added `Screen.size_changed` flag.
 
 v5.20 > v6.0
-- Change usage of ResourceBatch. All specific method were removed (like `add_texture` or `add_gltf`). Now all loaders should be added using `add_gltf` method. 
+- Change usage of `ResourceBatch`. All specific methods were removed (like `add_texture` or `add_gltf`). Now all loaders should be added using `add_loader` method. 
 
 v5.19 > v5.20
 - Added `ActionSequencer` playback speed.
@@ -164,16 +164,15 @@ v5.7 > v5.8
 Add `before_enter` and `before_exit` methods to ApplicationView.
 
 v5.6 > v5.7
-Update Threejs from 123 to 128. At this point, the boilerplate shouldn't have three as a dependency.
+Update Threejs from 123 to 128. From this point, the boilerplate shouldn't have three as a dependency.
 
 v5.5 > v5.6
-BasisLoader now receives a `renderer` and a `loader`
+- `BasisLoader` now receives a `renderer` and a `loader`
 
 v5.4 > v5.5
-All Views must have an url.
+- All Views must have an URL.
 
 v5.3 > v5.4
-
 All Views must have a draw.io XML (it could be empty) in order to make it work. 
 You should use `npm run create_view` command now to create new views.
 
@@ -182,11 +181,9 @@ You should use `npm run create_view` command now to create new views.
   - `update`: is the regular update method. The only difference is now it is called right after the transition is finished.
 
 v5.1 > v5.2
-
 `ViewComponent` constructor receives the name of the component.
 
 v5.0 > v5.1
-
 Added View transition system.
   - `MainApplication.start()` now is `MainApplication.on_enter()`
   - `MainApplication.end()` now is `MainApplication.on_exit()` 
@@ -194,7 +191,6 @@ Added View transition system.
   - All Components should extend from `ViewComponent` (from this core)
 
 v4.18 > v5.0
-
 * Added `init()` method to `AppApi.js`. `init()` is called at the very beginning of the execution. Even before start loading assets. Consider this function as the old `constructor()`. We added this to support `dispose` and `load` the entire app many times in a single run.
 
 * Added `Initializer`. Now you should remove on `AppApi.init()`:
@@ -210,19 +206,15 @@ v4.18 > v5.0
 * And other small changes. Please use [this commit](https://github.com/ohzinteractive/ohzi-boilerplate/commit/b3737d588ca5adbd24f1c0d150281dbe9ee21307) as reference.
 
 v4.9 > v4.18
-
 * `BaseApplication` post_start method changed to `on_post_start`
 
-v4.6.2 > v4.9
-
+v4.8 > v4.9
 * Update `THREEJS` to v123.
 
 v4.6.2 > v4.8
-
 * `CSSAnimator.finished_callback` Sends the animator itself instead of the HTML element.
 
 v4.1.2 > v4.2
-
 * `Configuration.is_mobile` Moved to OS class
 * `Configuration.is_ios` Moved to OS class
 * `Configuration.is_ipad` Moved to OS class 
@@ -241,13 +233,11 @@ v4.1.2 > v4.2
 
 * `Graphics.on_resize` called internally
 
-
-v3 > v4
-
+v3.1 > v4
 * Removed three from index. Now loaded as a module
 
-v3.1.0
+v3 > 3.1
 * `Screen.dpr` moved to `Configuration.dpr`
 
-v3.0
+v2 > v3
 * Zingtouch lib has been removed
