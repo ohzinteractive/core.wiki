@@ -1,3 +1,8 @@
+v9.5 > v10
+- Move `Input` from core to boilerplate.
+- Move `pit-js` from core to boilerplate.
+- Fix `snake_to_camelcase` on command lines.
+
 v9.4 > v9.5
 - Bring boilerplate tasks into core.
 - Update PIT to 2.0.0
