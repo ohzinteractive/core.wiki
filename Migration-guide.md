@@ -1,4 +1,8 @@
-v9.5 > v10
+v10.0 > v10.1
+- Add `fit_bounding_box_points` to `CameraUtilities`.
+- `Fix `capitalize` method to `create_view` and `create_component` commands.
+
+v9.5 > v10.0
 - Move `Input` from core to boilerplate.
 - Move `pit-js` from core to boilerplate.
 - Fix `snake_to_camelcase` on command lines.
