@@ -5,7 +5,7 @@ v10.3 > v10.4
 v10.2 > v10.3
 - Support Threejs attributes on Graphics initialization.
 - Return both mayor and minor versions on `Browser.version`.
-- Update create_view transition template.
+- Update `create_view` transition template.
 - Render bloom with non native resolution.
 
 v10.1 > v10.2
