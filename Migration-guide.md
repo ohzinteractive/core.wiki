@@ -1,4 +1,7 @@
 v10.3 > v10.4
+- Add VR browser detection to Browser.
+
+v10.3 > v10.4
 - Added `create-scene` command.
 - Added `load_iframes` and `load_elements` to `HTMLUtilities`.
 
