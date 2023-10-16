@@ -1,3 +1,14 @@
+v10.5 > v10.6
+- Refactored `Time`. Added `smooth_delta_time` and `fixed_delta_time`.
+- Added `fixed_update` to render loop.
+- Now debug draws objects in its own scene.
+- Added short naming to Time properties.
+- Added fixed_update and before_update to view manager.
+- Added ability to set `flipY`, `premultiplyAlpha` and `colorSpaceConversion` on texture initialization.
+- Added `wolvic` to vr browser list
+- Fixed `ActionSequencer` events not firing correctly when using `set_progress`.
+- Fixed `Browser.is_vr` method.
+
 v10.4 > v10.5
 - Add VR browser detection to `Browser`.
 
