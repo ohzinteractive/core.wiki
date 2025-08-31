@@ -1,3 +1,8 @@
+v12.0 > v12.1
+- Added custom loaders to scenes. 
+- Fixed JSONLoader. 
+- Updated types.
+
 v10.8 > v12.0 (v11 was the parallel version for OffscreenCanvas architecture)
 - Removed `EventManager`.
 - Removed `ViewContext`.
@@ -9,6 +14,8 @@ v10.8 > v12.0 (v11 was the parallel version for OffscreenCanvas architecture)
 - Renamed Scene Loading States.
 - Bringed loaders and Scene loader states to core.
 - Updated View Templates.
+- Updted Scene Templates.
+- Improved error handling and error message on assets requests.
 
 v10.7 > v10.8
 - Updated Three to 166.
