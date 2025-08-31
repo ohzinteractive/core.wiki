@@ -1,3 +1,6 @@
+v12.3 > v12.4
+- Changed default `imageOrientation` on `createImageBitmap`.
+
 v12.2 > v12.3
 - Updated `UnrealBloomRender` to work with srgb and linear colorspace.
 - Fixed unreal bloom to work with configured DPR.
