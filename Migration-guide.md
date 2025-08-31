@@ -1,3 +1,9 @@
+v10.8 > v12.0 (v11 was the parallel version for OffscreenCanvas architecture)
+- Removed `SceneController` (Thank you for all these years of service).
+- Renamed Scene Loading States.
+- Bringed loaders and Scene loader states to core.
+- Updated TemplateScene.
+
 v10.7 > v10.8
 - Updated Three to 166.
 - Added `start` command.
