@@ -1,3 +1,6 @@
+v12.6 > v12.7
+- Use `elapsed_time` from `requestAnimationFrame` instead of the `Clock` class.
+
 v12.5 > v12.6
 - Fixed `flipY`, `premultiplyAlpha` and `colorSpaceConversion` params.
 - Fixed `AsyncTexturesLoader` imports.
