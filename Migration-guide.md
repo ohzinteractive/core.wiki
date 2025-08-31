@@ -1,8 +1,14 @@
 v10.8 > v12.0 (v11 was the parallel version for OffscreenCanvas architecture)
+- Removed `EventManager`.
+- Removed `ViewContext`.
+- Created `TransitionManager`. Removed `show` and `hide` from transition system.
+- Sent transition data to transition manager by parameter.
+- Removed unnecesary comments.
+- Removed `Configuration` Singleton.
 - Removed `SceneController` (Thank you for all these years of service).
 - Renamed Scene Loading States.
 - Bringed loaders and Scene loader states to core.
-- Updated TemplateScene.
+- Updated View Templates.
 
 v10.7 > v10.8
 - Updated Three to 166.
