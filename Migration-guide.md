@@ -1,7 +1,11 @@
+v12.1 > v12.2
+- Removed UI layer from render loop.
+- Updated calculate sizes to make it work with vite.
+
 v12.0 > v12.1
 - Added custom loaders to scenes. 
 - Fixed JSONLoader. 
-- Updated types.
+- Improved types.
 
 v10.8 > v12.0 (v11 was the parallel version for OffscreenCanvas architecture)
 - Removed `EventManager`.
