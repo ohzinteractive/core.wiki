@@ -1,3 +1,8 @@
+v12.4 > v12.5
+- Initialized scenes only once if they weren't disposed.
+- Moved `calculate-assets-sizes` command to boilerplate.
+- Fixed `create_compoment` command.
+
 v12.3 > v12.4
 - Changed default `imageOrientation` on `createImageBitmap`.
 
