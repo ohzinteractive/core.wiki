@@ -1,3 +1,12 @@
+v10.7 > v10.8
+- Updated Three to 166.
+- Added `start` command.
+
+v10.6 > v10.7
+- Updated Three to 161.
+- Improved `immersive-vr` compatibility detection.
+- Added `compile` and `compile_async` methods to Grahics.
+
 v10.5 > v10.6
 - Refactored `Time`. Added `smooth_delta_time` and `fixed_delta_time`.
 - Added `fixed_update` to render loop.
@@ -5,9 +14,11 @@ v10.5 > v10.6
 - Added short naming to Time properties.
 - Added fixed_update and before_update to view manager.
 - Added ability to set `flipY`, `premultiplyAlpha` and `colorSpaceConversion` on texture initialization.
-- Added `wolvic` to vr browser list
+- Added `wolvic` to vr browser list.
 - Fixed `ActionSequencer` events not firing correctly when using `set_progress`.
 - Fixed `Browser.is_vr` method.
+- Made `create-tag` command cross-platform compatible.
+- Made `calculate-sizes` command cross-platform compatible
 
 v10.4 > v10.5
 - Add VR browser detection to `Browser`.
@@ -60,7 +71,7 @@ v8.0 > v8.1
 - Add VR Support on three 148.
 
 v7.1 > v8.0
-- Update Three to 148.
+- Updated Three to 148.
 
 v7.0 > v7.1
 - Refactored `GPUParticleSystem`.
