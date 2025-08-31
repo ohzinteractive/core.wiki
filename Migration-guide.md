@@ -1,3 +1,8 @@
+v12.2 > v12.3
+- Updated `UnrealBloomRender` to work with srgb and linear colorspace.
+- Fixed unreal bloom to work with configured DPR.
+- Fixed `CameraUtilities` plane intersection with orthographic camera.
+
 v12.1 > v12.2
 - Removed UI layer from render loop.
 - Updated calculate sizes to make it work with vite.
