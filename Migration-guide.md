@@ -1,3 +1,7 @@
+v12.5 > v12.6
+- Fixed `flipY`, `premultiplyAlpha` and `colorSpaceConversion` params.
+- Fixed `AsyncTexturesLoader` imports.
+
 v12.4 > v12.5
 - Initialized scenes only once if they weren't disposed.
 - Moved `calculate-assets-sizes` command to boilerplate.
