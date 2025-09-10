@@ -1,6 +1,7 @@
 v12.7 > v12.8
 - View states now receive action sequencer on `before_enter` calls. 
 - Action sequencer now has methods to set initial and final values on a channel.
+- Fixed `create_view` command.
 
 v12.6 > v12.7
 - Use `elapsed_time` from `requestAnimationFrame` instead of the `Clock` class.
