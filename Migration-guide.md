@@ -1,3 +1,21 @@
+v12.11 > v13.0
+- Support WebGPU.
+- Use WebGPURenderer by default.
+- Port `Grid` to TSL.
+- Port entire code to TypeScript.
+- Switch Standardx with eslint.
+- Remove `Editor`.
+- Remove `UI`.
+- Remove `OutlineRender`.
+- Remove `PlanarReflectionsRender`.
+- Rename `set_RT_0`, `set_RT_1`, `set_RT_2`, `set_RT_3`, `set_RT_4` to `set_blur_texture_1`, `set_blur_texture_2`, `set_blur_texture_3`, `set_blur_texture_4` on `UnrealBloomComposeMaterial`.
+- Remove `RGBETextureLoader` and add `HDRTextureLoader`.
+- Remove `MeshBatcher` and `GeometryBatcher`.
+- Improve `NormalRenderer`.
+- Remove unnecessary `JDoc` syntax.
+- Move `CameraController` to core.
+- Update `create-view`, `create-scene`, `create-component` and `create-transition` to support TypeScript.
+
 v12.10 > v12.11
 - Setup camera on scene init.
 - Added `super.start` on TemplateView.
