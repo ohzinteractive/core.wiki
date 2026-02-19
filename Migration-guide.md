@@ -1,3 +1,14 @@
+v12.10 > v12.11
+- Setup camera on scene init.
+- Added `super.start` on TemplateView.
+
+v12.9 > v12.10
+- Added `create-transition` command.
+
+v12.8 > v12.9
+- Added `generate_uuid` method to OMath.
+- Fixed `before_enter` call order
+
 v12.7 > v12.8
 - View states now receive action sequencer on `before_enter` calls. 
 - Action sequencer now has methods to set initial and final values on a channel.
