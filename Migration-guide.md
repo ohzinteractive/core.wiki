@@ -1,3 +1,18 @@
+v13.3 > v14.0
+- Add MCP Server.
+
+v13.2 > v13.3
+- Update threejs to 183.
+
+v13.1 > v13.2
+- Set size to renderer properly.
+
+v13.0 > v13.1
+- Add documentation files for core Classes.
+- Add llms.txt and llms-full.txt
+- Add CLAUDE.md.
+- Update three version to 182. 
+
 v12.11 > v13.0
 - Support WebGPU.
 - Use WebGPURenderer by default.
